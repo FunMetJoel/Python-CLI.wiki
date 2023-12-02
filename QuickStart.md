@@ -44,6 +44,3 @@ myCLI.printHeader()
 while True:
     myCLI.newCommand()
 ```
-
-
-```
